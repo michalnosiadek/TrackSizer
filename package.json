@@ -1,0 +1,9 @@
+{
+  "name": "thewavesmith",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TheWavesmith — a private local browser app for resizing WAV tracks and exporting WAV or MP3 files.",
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}
